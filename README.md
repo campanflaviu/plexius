@@ -1,5 +1,5 @@
 Small Chrome extensions that for now shows the imdb rating (and link) in Plex Web 3.0.
-Available at https://chrome.google.com/webstore/detail/plexius/cghenlijcboahfbcgiccpnmagdhihiho
+Available at https://chromewebstore.google.com/detail/plexius/cghenlijcboahfbcgiccpnmagdhihiho
 
 Current features:
  - IMDB and Trakt ratings
